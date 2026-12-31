@@ -2,7 +2,7 @@
 
 A multi-school office portal built on plain Node.js, with a super admin console, a sign-in page for each school, subscription billing and modules for running the school office.
 
-**[Open the live demo](https://ahmedirshadchanna-arch.github.io/school-office-portal-demo/)**
+**[Open the live demo](https://muhammadirshad-dev.github.io/school-office-portal-demo/)**
 
 The demo uses sample data and runs entirely in your browser. The demo accounts are listed on the sign-in page. Do not enter real student or staff information.
 
